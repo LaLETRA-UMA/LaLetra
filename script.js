@@ -5,6 +5,7 @@
 // anio: año
 
 const revistas = [
+  { id: "157iafOsjFzaBbNrxV3xlH1ENB8JLTJFw", titulo: "La Letra #38", subtitulo: "Noviembre 2026", anio: 2026, num: 38},
   { id: "1x2f8N9iQtY8334iTLhfN6wehkOq2nzQP", titulo: "La Letra #37", subtitulo: "Octubre 2026", anio: 2026, num: 37},
   { id: "12wK14J3tfXWuquhAuSleK6O7d6F7Oxh7", titulo: "La Letra #36", subtitulo: "Abril–Junio 2026", anio: 2026, num: 36 },
   { id: "1Dls0hejiNDjPFCzZoRbydMzs6tvbM6Os", titulo: "La Letra #35", subtitulo: "Febrero–Marzo 2026", anio: 2026, num: 35 },
